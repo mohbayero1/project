@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kawo Community People</title>
+  <link rel="stylesheet" href="Kawo.css" />
+  <!-- Font Awesome (icons) -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <meta name="description" content="Kawo Community People — Connecting people through digital access, training, and support in Kawo, Kaduna." />
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header class="header">
+    <div class="container nav">
+      <a href="#" class="brand">Kawo Community People</a>
+
+      <button class="icon-btn" id="darkToggle" aria-label="Toggle dark mode">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+
+      <button class="icon-btn hamburger" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <nav id="navLinks" class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#faq">FAQ</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#blog">Blog</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1 class="reveal">Connecting Kawo Kaduna to the Digital World</h1>
+        <p class="reveal" style="--d:0.1s">
+          Free Community WiFi • Digital Training • Tech Support • E-learning Hub
+        </p>
+        <div class="hero-cta reveal" style="--d:0.2s">
+          <a href="#services" class="btn">Explore Services</a>
+          <a href="#contact" class="btn btn-outline">Get Involved</a>
+        </div>
+      </div>
+      <div class="hero-media reveal" style="--d:0.25s">
+        
+        <img src="images/kawo1.jpg" alt="Community WiFi in Kawo" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">Our Services</h2>
+      <div class="grid cards">
+        <article class="card reveal">
+          <img src="images/community.jpg" alt="Community WiFi" />
+          <h3><i class="fa-solid fa-wifi"></i> Community WiFi</h3>
+          <p>Affordable and reliable internet access across Kawo for students, families, and small businesses.</p>
+        </article>
+        <article class="card reveal" style="--d:0.05s">
+          <img src="images/digital.jpg" alt="Digital Skills Training" />
+          <h3><i class="fa-solid fa-laptop-code"></i> Digital Skills Training</h3>
+          <p>Hands-on workshops: computer basics, web, online safety, and starting a digital business.</p>
+        </article>
+        <article class="card reveal" style="--d:0.1s">
+          <img src="images/tech.jpg" alt="Tech Support Desk" />
+          <h3><i class="fa-solid fa-headset"></i> Tech Support Desk</h3>
+          <p>Help with smartphones, laptops, repairs, app installs, and connectivity troubleshooting.</p>
+        </article>
+        <article class="card reveal" style="--d:0.15s">
+          <img src="images/E-learning.jpg" alt="E-learning Hub" />
+          <h3><i class="fa-solid fa-book-open-reader"></i> E-learning Hub</h3>
+          <p>Quiet study spaces, offline resources (Kolibri/RACHEL), and exam prep support.</p>
+        </article>
+        <article class="card reveal" style="--d:0.2s">
+          <img src="images/social.jpg" alt="Social Media Training" />
+          <h3><i class="fa-brands fa-instagram"></i> Social Media Training</h3>
+          <p>Grow safely online with content skills for Instagram, X, TikTok, and YouTube.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section alt">
+    <div class="container">
+      <h2 class="section-title reveal">Frequently Asked Questions</h2>
+
+      <div class="accordion reveal">
+        <button class="acc-btn" aria-expanded="false">
+          <span>How do I connect to the community WiFi?</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="acc-panel">
+          Select <strong>“Kawo Community WiFi”</strong> from your WiFi list at any hotspot and follow the sign-in page.
+        </div>
+
+        <button class="acc-btn" aria-expanded="false">
+          <span>Is the training free?</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="acc-panel">
+          Yes. Basic training is free. Some advanced or certification classes may have a small fee.
+        </div>
+
+        <button class="acc-btn" aria-expanded="false">
+          <span>How can I support this project?</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="acc-panel">
+          Volunteer as a trainer, donate devices or data, or partner with us to expand coverage.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">What People Say</h2>
+      <div class="slider reveal">
+        <div class="slides">
+          <figure class="slide">
+            <blockquote>“I learned to apply for scholarships online. This project changed my future.”</blockquote>
+            <figcaption>— Amina, Student</figcaption>
+          </figure>
+          <figure class="slide">
+            <blockquote>“Free WiFi helped me sell on WhatsApp and Instagram. Sales doubled!”</blockquote>
+            <figcaption>— Musa, Entrepreneur</figcaption>
+          </figure>
+          <figure class="slide">
+            <blockquote>“My kids study with e-learning content after school. It’s a big relief.”</blockquote>
+            <figcaption>— Fatima, Parent</figcaption>
+          </figure>
+        </div>
+        <div class="slider-controls">
+          <button class="slider-btn" id="prev"><i class="fa-solid fa-arrow-left"></i></button>
+          <button class="slider-btn" id="next"><i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+        <div class="dots" id="dots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog -->
+  <section id="blog" class="section alt">
+    <div class="container">
+      <h2 class="section-title reveal">Community Blog</h2>
+      <div class="grid blog-grid">
+        <article class="post card reveal">
+          <img src="images/digital-skills.jpg" alt="Digital Skills">
+          <h3>5 Digital Skills Every Youth Should Learn</h3>
+          <p class="clamp">
+            Technology unlocks opportunities. Start with typing, email, online research, basic design,
+            and simple coding. These skills boost education, jobs, and business growth in Kawo Kaduna.
+          </p>
+          <button class="link more">Read more</button>
+        </article>
+        <article class="post card reveal" style="--d:0.05s">
+          <img src="images/com-wifi.png" alt="Community WiFi">
+          <h3>Why Free Community WiFi Matters</h3>
+          <p class="clamp">
+            Access to information changes lives: students learn better, businesses grow, and families
+            stay connected. Community networks build inclusion, safety, and local innovation.
+          </p>
+          <button class="link more">Read more</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">Community Gallery</h2>
+      <div class="images/gallery-grid reveal">
+        <img src="training.jpg" alt="Training session" />
+        <img src="images/wifi-hub.jpg" alt="Community WiFi hub" />
+        <img src="images/youth-learning.jpg" alt="Youth learning" />
+        <img src="images/tech-support.jpg" alt="Tech support desk" />
+        <img src="images/outdoor.jpg" alt="Outdoor hotspot" />
+        <img src="images/workshop.jpg" alt="Workshop group" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section alt">
+    <div class="container">
+      <h2 class="section-title reveal">Contact Us</h2>
+
+      <div class="contact-grid reveal">
+        <div>
+          <p><i class="fa-brands fa-whatsapp"></i> WhatsApp / Phone: <a href="tel:+2349064564394">09064564394</a></p>
+          <p><i class="fa-solid fa-envelope"></i> Email: <a href="mailto:mohbayero@gmail.com">mohbayero@gmail.com</a></p>
+          <p><i class="fa-solid fa-location-dot"></i> Location: Kawo, Kaduna</p>
+          <div class="socials">
+            <a href="#" aria-label="Facebook.com"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#" aria-label="Instagram.com"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <form class="contact-form" onsubmit="event.preventDefault(); alert('Thanks! We will get back to you.');">
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Your Email" required />
+          <textarea 
+          class="text"
+          placeholder="Your Message" rows="5" required></textarea>
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2025 Kawo Community People — Connecting people through digital access, training, and support.</p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a class="fab-whatsapp" href="https://wa.me/2349064564394" target="_blank" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- Lightbox -->
+  <div id="lightbox" aria-hidden="true"></div>
+
+  <script src="kawo.js"></script>
+</body>
+</html>
+
